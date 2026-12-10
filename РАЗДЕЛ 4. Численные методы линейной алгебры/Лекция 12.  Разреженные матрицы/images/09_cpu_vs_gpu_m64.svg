@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="590" viewBox="0 0 1080 590" font-family="Segoe UI, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x='24.00' y='34.00' font-size='22.0' fill='#1e293b' font-weight='600' text-anchor='start'>Разреженный Холецкий: CPU против GPU (cuDSS)</text>
+<text x='24.00' y='56.00' font-size='13.0' fill='#64748b' font-weight='normal' text-anchor='start'>3D-Лапласиан 64x64x64: n = 262144, nnz = 1810432, double</text>
+<line x1='24.00' y1='68.00' x2='1056.00' y2='68.00' stroke='#e2e8f0' stroke-width='1.00' stroke-opacity='1.00' stroke-linecap='round'/>
+<rect x='330.00' y='80.00' width='12.00' height='12.00' fill='#f59e0b'/>
+<text x='348.00' y='91.00' font-size='12.0' fill='#475569' font-weight='normal' text-anchor='start'>CPU — наивный однопоточный Холецкий</text>
+<rect x='660.00' y='80.00' width='12.00' height='12.00' fill='#10b981'/>
+<text x='678.00' y='91.00' font-size='12.0' fill='#475569' font-weight='normal' text-anchor='start'>GPU — NVIDIA cuDSS</text>
+<text x='314.00' y='150.00' font-size='14.0' fill='#1e293b' font-weight='600' text-anchor='end'>Перестановка</text>
+<line x1='330.00' y1='188.00' x2='780.00' y2='188.00' stroke='#e2e8f0' stroke-width='1.00' stroke-opacity='1.00' stroke-linecap='round'/>
+<rect x='330.00' y='156.00' width='245.78' height='18.00' fill='#10b981'/>
+<text x='583.78' y='170.00' font-size='12.5' fill='#065f46' font-weight='normal' text-anchor='start'>1.17 с</text>
+<text x='314.00' y='228.00' font-size='14.0' fill='#1e293b' font-weight='600' text-anchor='end'>Дерево + символьное</text>
+<line x1='330.00' y1='266.00' x2='780.00' y2='266.00' stroke='#e2e8f0' stroke-width='1.00' stroke-opacity='1.00' stroke-linecap='round'/>
+<rect x='330.00' y='234.00' width='15.23' height='18.00' fill='#10b981'/>
+<text x='353.23' y='248.00' font-size='12.5' fill='#065f46' font-weight='normal' text-anchor='start'>72.6 мс</text>
+<text x='314.00' y='306.00' font-size='14.0' fill='#1e293b' font-weight='600' text-anchor='end'>Холецкий (числа)</text>
+<line x1='330.00' y1='344.00' x2='780.00' y2='344.00' stroke='#e2e8f0' stroke-width='1.00' stroke-opacity='1.00' stroke-linecap='round'/>
+<rect x='330.00' y='312.00' width='184.37' height='18.00' fill='#10b981'/>
+<text x='522.37' y='326.00' font-size='12.5' fill='#065f46' font-weight='normal' text-anchor='start'>879.1 мс</text>
+<text x='314.00' y='384.00' font-size='14.0' fill='#1e293b' font-weight='600' text-anchor='end'>Решение (L, Lᵀ)</text>
+<line x1='330.00' y1='422.00' x2='780.00' y2='422.00' stroke='#e2e8f0' stroke-width='1.00' stroke-opacity='1.00' stroke-linecap='round'/>
+<rect x='330.00' y='390.00' width='4.62' height='18.00' fill='#10b981'/>
+<text x='342.62' y='404.00' font-size='12.5' fill='#065f46' font-weight='normal' text-anchor='start'>22.0 мс</text>
+<text x='314.00' y='462.00' font-size='14.0' fill='#1e293b' font-weight='600' text-anchor='end'>ИТОГО</text>
+<line x1='330.00' y1='500.00' x2='780.00' y2='500.00' stroke='#e2e8f0' stroke-width='1.00' stroke-opacity='1.00' stroke-linecap='round'/>
+<rect x='330.00' y='468.00' width='450.00' height='18.00' fill='#10b981'/>
+<text x='788.00' y='482.00' font-size='12.5' fill='#065f46' font-weight='normal' text-anchor='start'>2.15 с</text>
+<text x='960.00' y='92.00' font-size='12.0' fill='#64748b' font-weight='normal' text-anchor='start'>ускорение</text>
+</svg>
